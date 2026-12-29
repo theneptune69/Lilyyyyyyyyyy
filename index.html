@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year, Lily — Limitless Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-blue" aria-hidden="true"></div>
+  <div class="bg-orb orb-purple" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <!-- PAGE 0: NEW YEAR HERO -->
+    <section id="page-0" class="screen is-active">
+      <article class="card center hero">
+        <div class="gojo-banner">
+          <img src="./gojo1.jpg" alt="Gojo" />
+        </div>
+        <div class="eyebrow">Domain Expansion &middot; New Year 2027</div>
+        <h1>Happy New Year,<br /><em>Lily</em></h1>
+        <p class="lead">
+          To my favorite twin, my most trusted bestie, and the only person who survives my daily chaos.
+          Before you unlock your New Year boxes, you have one very serious question to answer.
+        </p>
+        <div class="actions">
+          <button type="button" class="btn btn-infinity" data-go="1">Enter the Domain</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- PAGE 1: WHO'S YOUR MAN? GATE -->
+    <section id="page-1" class="screen">
+      <article class="card center">
+        <div class="gojo-banner small-banner">
+          <img src="./gojo3.jpg" alt="Gojo" />
+        </div>
+        <div class="eyebrow">Final Check</div>
+        <h2>Lily, who's your man?</h2>
+        <p id="tease-msg" class="tease" hidden></p>
+        <div class="choice-row">
+          <button type="button" id="btn-me" class="btn btn-infinity">Me</button>
+          <button type="button" id="btn-gojo" class="btn btn-ghost">Gojo</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- PAGE 2: GIFT HUB (3 BOXES) -->
+    <section id="page-2" class="screen">
+      <article class="card center">
+        <div class="eyebrow">Good answer &middot; Unlocked</div>
+        <h2>Your 3 New Year Boxes</h2>
+        <p class="sub">Pick a box to unlock your surprises, videos, and tribute.</p>
+
+        <div class="hub-grid">
+          <button type="button" class="tile" data-go="3">
+            <span class="tile-num">Box 01</span>
+            <span class="tile-title">Cute Pics &amp; Track 1</span>
+            <span class="tile-desc">lily1.mp3 + 3 photo frames</span>
+          </button>
+          <button type="button" class="tile" data-go="4">
+            <span class="tile-num">Box 02</span>
+            <span class="tile-title">Bestie Videos</span>
+            <span class="tile-desc">2 video frames + compliments</span>
+          </button>
+          <button type="button" class="tile tile-wide" data-go="5">
+            <span class="tile-num">Box 03</span>
+            <span class="tile-title">Voice Gate &amp; Final Letter</span>
+            <span class="tile-desc">Say the line to unlock + lily2.mp3</span>
+          </button>
+        </div>
+
+        <div class="gojo-strip">
+          <img src="./gojo2.jpg" alt="Gojo" />
+          <img src="./gojo4.jpg" alt="Gojo" />
+          <img src="./gojo5.jpg" alt="Gojo" />
+          <img src="./gojo6.jpg" alt="Gojo" />
+        </div>
+      </article>
+    </section>
+
+    <!-- BOX 1: PICS + MUSIC 1 -->
+    <section id="page-3" class="screen">
+      <article class="card center">
+        <div class="eyebrow">Box 01</div>
+        <h2>Your Best Frames</h2>
+
+        <div class="lock-box" id="box1-lock">
+          <p class="sub">Quick bestie check to open Box 01: What's your #1 vibe in 2027?</p>
+          <div class="pill-row">
+            <button type="button" class="pill unlock-b1">Unbothered &amp; iconic</button>
+            <button type="button" class="pill unlock-b1">Chaotic &amp; cute</button>
+            <button type="button" class="pill unlock-b1">Main character energy</button>
+          </div>
+        </div>
+
+        <div id="box1-content" hidden>
+          <div class="player-box">
+            <p class="track-label">Now Playing: <code>lily1.mp3</code></p>
+            <button type="button" class="btn btn-infinity" id="play-1">Play Track 1</button>
+            <p id="status-1" class="sub small">Ready</p>
+            <audio id="audio-1" src="./lily1.mp3" preload="metadata"></audio>
+          </div>
+
+          <div class="media-grid three">
+            <figure class="media-frame">
+              <img src="./lilypic.jpg" alt="Lily" onerror="this.style.opacity=0.25" />
+              <figcaption>Pretty, effortless, unbeatable.</figcaption>
+            </figure>
+            <figure class="media-frame">
+              <img src="./lilypic2.jpg" alt="Lily 2" onerror="this.style.opacity=0.25" />
+              <figcaption>Cutest twin on the planet.</figcaption>
+            </figure>
+            <figure class="media-frame">
+              <img src="./lilypic3.jpg" alt="Lily 3" onerror="this.style.opacity=0.25" />
+              <figcaption>Always stealing the spotlight.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-infinity" data-go="4">Open Next Box</button>
+          <button type="button" class="btn btn-ghost" data-go="2">All Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- BOX 2: VIDEOS + COMPLIMENTS -->
+    <section id="page-4" class="screen">
+      <article class="card center">
+        <div class="eyebrow">Box 02</div>
+        <h2>Your Videos</h2>
+
+        <div class="lock-box" id="box2-lock">
+          <p class="sub">Pick your favorite Gojo trait to unlock Box 02:</p>
+          <div class="pill-row">
+            <button type="button" class="pill unlock-b2">The eyes</button>
+            <button type="button" class="pill unlock-b2">The smirk</button>
+            <button type="button" class="pill unlock-b2">Zero fear</button>
+          </div>
+        </div>
+
+        <div id="box2-content" hidden>
+          <div class="media-grid two">
+            <figure class="media-frame">
+              <video controls playsinline preload="metadata" src="./lilyvideo1.mp4"></video>
+              <figcaption>Your face and that smile literally fix bad days instantly.</figcaption>
+            </figure>
+            <figure class="media-frame">
+              <video controls playsinline preload="metadata" src="./lilyvideo2.mp4"></video>
+              <figcaption>Pure chaotic comfort—never stop being this real.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-infinity" data-go="5">Open Final Box</button>
+          <button type="button" class="btn btn-ghost" data-go="2">All Boxes</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- BOX 3: VOICE GATE + TRIBUTE + MUSIC 2 -->
+    <section id="page-5" class="screen">
+      <article class="card center">
+        <div class="eyebrow">Box 03 &middot; Final Vault</div>
+        <h2>One Last Line</h2>
+
+        <div id="box3-lock" class="lock-box">
+          <p class="sub">Tap the mic and say: <strong>"Happy New Year bestie"</strong> (or type it below if your browser blocks the mic).</p>
+          <div class="actions" style="margin-top:12px;">
+            <button type="button" id="mic-btn" class="btn btn-infinity">Tap &amp; Speak</button>
+          </div>
+          <p id="mic-status" class="sub small"></p>
+          <div class="fallback-row">
+            <input type="text" id="voice-fallback" placeholder="Or type it here..." class="text-input" />
+            <button type="button" id="voice-submit" class="btn btn-ghost">Unlock</button>
+          </div>
+        </div>
+
+        <div id="box3-content" hidden>
+          <div class="letter">
+            <p>Lily,</p>
+            <p>
+              Honestly, thank you for the trust you put in me every single day. The random class updates,
+              the daily videos and pics, the dumb jokes, the late-night rants—you let me be part of your
+              everyday life, and I never take that for granted.
+            </p>
+            <p>
+              We roast each other endlessly, call each other names, and still somehow remain the most loyal
+              duo alive. I hope 2027 brings you loud laughs, zero stress, and every win you deserve—and
+              no matter who shows up in our lives later, this twinship stays locked in forever.
+            </p>
+            <p class="sig">&mdash; Happy New Year, twin. Always in your corner.</p>
+          </div>
+
+          <div class="player-box">
+            <p class="track-label">Final Track: <code>lily2.mp3</code></p>
+            <button type="button" class="btn btn-infinity" id="play-2">Play Track 2</button>
+            <p id="status-2" class="sub small">Ready</p>
+            <audio id="audio-2" src="./lily2.mp3" preload="metadata"></audio>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" data-go="2">All Boxes</button>
+          <button type="button" class="btn btn-ghost" id="btn-replay">Replay from Start</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
