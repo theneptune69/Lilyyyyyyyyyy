@@ -87,7 +87,7 @@
 
   function checkPhrase(text) {
     const low = (text || "").toLowerCase();
-    return low.includes("happy new year") || low.includes("bestie") || low.includes("twin");
+    return low.includes("I love you Daddy") || low.includes("bestie") || low.includes("twin");
   }
 
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
